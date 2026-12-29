@@ -1,0 +1,7 @@
+# Build output
+/build/
+*.exe
+*.pdb
+
+# Third-party game and dgVoodoo files are not redistributed
+/assets/
